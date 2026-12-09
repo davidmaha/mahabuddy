@@ -1,0 +1,29 @@
+{
+  "name": "Slime",
+  "author": "MahaBuddy",
+  "description": "A calm green blob.",
+  "palette": { "o": "#17331f", "g": "#6fcf7a", "d": "#4fae5c", "s": "#10241a" },
+  "grid": [
+    "................",
+    ".....oooooo.....",
+    "...ooggggggoo...",
+    "..oggggggggggo..",
+    ".oggggggggggggo.",
+    ".ogssssssssssgo.",
+    ".ogssssssssssgo.",
+    ".ogssssssssssgo.",
+    ".oggggggggggggo.",
+    ".odggggggggggdo.",
+    "..oddddddddddo..",
+    "...oooooooooo..."
+  ],
+  "iconRows": 12,
+  "eyes": {
+    "idle":      [[5,5],[5,6],[10,5],[10,6]],
+    "working":   [[4,5],[4,6],[9,5],[9,6]],
+    "working_alt": [[5,5],[5,6],[10,5],[10,6]],
+    "done":      [[4,6],[5,5],[6,6],[9,6],[10,5],[11,6]],
+    "attention": [[4,5],[4,6],[5,5],[5,6],[10,5],[10,6],[11,5],[11,6]],
+    "error":     [[4,5],[6,5],[5,6],[4,7],[6,7],[9,5],[11,5],[10,6],[9,7],[11,7]]
+  }
+}

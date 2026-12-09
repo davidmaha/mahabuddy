@@ -1,0 +1,6 @@
+.DS_Store
+build/
+*.bak*
+*.p12
+*.pem
+dist/

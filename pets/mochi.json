@@ -1,0 +1,187 @@
+{
+ "name": "Mochi",
+ "author": "MahaBuddy",
+ "description": "A sleepy pixel cat.",
+ "palette": {
+  "o": "#2b1d1a",
+  "f": "#e8c9a0",
+  "d": "#c9a070",
+  "p": "#f4a6b0",
+  "s": "#1f1a2a"
+ },
+ "grid": [
+  "..oo........oo..",
+  ".oppo......oppo.",
+  ".opffoooooofppo.",
+  ".offfffffffffo..",
+  "offfffffffffffo.",
+  "offsssssssssffo.",
+  "offsssssssssffo.",
+  "offsssssssssffo.",
+  "offfffppfffffo..",
+  ".offfffffffffo..",
+  "..offddddddffo..",
+  "..oofffffffoo...",
+  "...ofo....ofo...",
+  "...ooo....ooo..."
+ ],
+ "iconRows": 10,
+ "eyes": {
+  "idle": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "working": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "working_alt": [
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "done": [
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "attention": [
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "error": [
+   [
+    3,
+    5
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    11,
+    7
+   ]
+  ]
+ }
+}

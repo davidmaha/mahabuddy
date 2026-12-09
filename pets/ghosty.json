@@ -1,0 +1,186 @@
+{
+ "name": "Ghosty",
+ "author": "MahaBuddy",
+ "description": "A friendly little ghost.",
+ "palette": {
+  "o": "#2a2f4a",
+  "w": "#eef0fb",
+  "g": "#c9cff0",
+  "s": "#1b1d33"
+ },
+ "grid": [
+  "................",
+  ".....oooooo.....",
+  "...ooowwwwwooo..",
+  "..owwwwwwwwwwwo.",
+  ".owwwwwwwwwwwwwo",
+  ".owwsssssssswwwo",
+  ".owwsssssssswwwo",
+  ".owwsssssssswwwo",
+  ".owwwwwwwwwwwwwo",
+  ".owwwwwwwwwwwwgo",
+  ".owwwwwwwwwwwggo",
+  ".owwwwwwwwwwgggo",
+  ".owwoowwwoowwgo.",
+  "..oo.oowoo.ooo.."
+ ],
+ "iconRows": 12,
+ "eyes": {
+  "idle": [
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "working": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ]
+  ],
+  "working_alt": [
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "done": [
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "attention": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "error": [
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    11,
+    7
+   ]
+  ]
+ }
+}
